@@ -38,3 +38,53 @@
 2026-12-04 04:10:48,603 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Nível de formação docente/range_2012_2020/municipios/education_level_mod_11.json | 2560 linhas
 2026-12-04 04:11:01,687 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Nível de formação docente/range_2012_2020/municipios/education_level_mod_12.json | 2775 linhas
 2026-12-04 04:11:01,688 [INFO] Fim do bloco: Nível de formação docente | novos: 38 | já existiam: 0 | falhas: 0
+2026-12-04 04:11:04,945 [INFO] Iniciando bloco: Formação em licenciatura
+2026-12-04 04:11:16,363 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/dados_gerais.json | 27 linhas
+2026-12-04 04:11:27,068 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/adm_dependency_1.json | 27 linhas
+2026-12-04 04:11:37,930 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/adm_dependency_2.json | 27 linhas
+2026-12-04 04:11:48,931 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/adm_dependency_3.json | 27 linhas
+2026-12-04 04:11:59,712 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/adm_dependency_4.json | 27 linhas
+2026-12-04 04:12:11,009 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/location_1.json | 27 linhas
+2026-12-04 04:12:21,953 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/location_2.json | 27 linhas
+2026-12-04 04:12:32,727 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_1.json | 27 linhas
+2026-12-04 04:12:43,468 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_2.json | 27 linhas
+2026-12-04 04:12:54,260 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_3.json | 27 linhas
+2026-12-04 04:13:05,064 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_4.json | 27 linhas
+2026-12-04 04:13:16,003 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_5.json | 27 linhas
+2026-12-04 04:13:26,732 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_6.json | 27 linhas
+2026-12-04 04:13:37,517 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_7.json | 27 linhas
+2026-12-04 04:13:48,259 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_8.json | 27 linhas
+2026-12-04 04:13:58,999 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_9.json | 27 linhas
+2026-12-04 04:14:09,736 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_10.json | 27 linhas
+2026-12-04 04:14:20,469 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_11.json | 27 linhas
+2026-12-04 04:14:31,239 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/education_level_mod_12.json | 27 linhas
+2026-12-04 04:14:42,131 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/contract_type_null.json | 27 linhas
+2026-12-04 04:14:53,213 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/contract_type_1.json | 27 linhas
+2026-12-04 04:15:04,046 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/contract_type_2.json | 27 linhas
+2026-12-04 04:15:14,782 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/contract_type_3.json | 26 linhas
+2026-12-04 04:15:25,538 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/estado/contract_type_4.json | 26 linhas
+2026-12-04 04:15:41,074 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/dados_gerais.json | 6048 linhas
+2026-12-04 04:15:51,796 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/adm_dependency_1.json | 438 linhas
+2026-12-04 04:16:07,150 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/adm_dependency_2.json | 6048 linhas
+2026-12-04 04:16:22,588 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/adm_dependency_3.json | 6048 linhas
+2026-12-04 04:16:36,283 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/adm_dependency_4.json | 2436 linhas
+2026-12-04 04:16:51,909 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/location_1.json | 6048 linhas
+2026-12-04 04:17:07,588 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/location_2.json | 5994 linhas
+2026-12-04 04:17:22,511 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_1.json | 5460 linhas
+2026-12-04 04:17:38,112 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_2.json | 6048 linhas
+2026-12-04 04:17:51,804 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_3.json | 3153 linhas
+2026-12-04 04:18:07,433 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_4.json | 6048 linhas
+2026-12-04 04:18:24,083 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_5.json | 6045 linhas
+2026-12-04 04:18:38,644 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_6.json | 5082 linhas
+2026-12-04 04:18:53,923 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_7.json | 6048 linhas
+2026-12-04 04:19:06,167 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_8.json | 1197 linhas
+2026-12-04 04:19:21,381 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_9.json | 5829 linhas
+2026-12-04 04:19:36,415 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_10.json | 4776 linhas
+2026-12-04 04:19:48,948 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_11.json | 1536 linhas
+2026-12-04 04:20:01,355 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/education_level_mod_12.json | 1665 linhas
+2026-12-04 04:20:14,977 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/contract_type_null.json | 2439 linhas
+2026-12-04 04:20:30,543 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/contract_type_1.json | 6048 linhas
+2026-12-04 04:20:45,718 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/contract_type_2.json | 5961 linhas
+2026-12-04 04:20:57,277 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/contract_type_3.json | 900 linhas
+2026-12-04 04:21:08,996 [INFO] OK | /home/runner/work/raspagem-de-dados-mapfor-LDE/raspagem-de-dados-mapfor-LDE/dados/Formação em licenciatura/range_2012_2020/municipios/contract_type_4.json | 918 linhas
+2026-12-04 04:21:08,996 [INFO] Fim do bloco: Formação em licenciatura | novos: 48 | já existiam: 0 | falhas: 0
