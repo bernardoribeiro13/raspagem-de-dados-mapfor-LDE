@@ -1,0 +1,77 @@
+name: Coletar dados MapFor
+
+# Só roda quando alguém aperta o botão "Run workflow"
+on:
+  workflow_dispatch:
+    inputs:
+      bloco:
+        description: "Qual bloco coletar (números no README)"
+        type: choice
+        default: todos
+        options: [todos, "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+      refazer:
+        description: "Coletar de novo o que já existe"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Coletar e salvar cada bloco
+        shell: bash
+        env:
+          BLOCO: ${{ inputs.bloco }}
+          REFAZER: ${{ inputs.refazer }}
+        run: |
+          set -u
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export COLETA_ID="$(date -u +%Y%m%d_%H%M%S)"
+          # para de iniciar arquivos novos depois de 5h (o GitHub corta em 6h)
+          export COLETA_PRAZO="$(( $(date +%s) + 18000 ))"
+          if [ "$BLOCO" = "todos" ]; then blocos="1 2 3 4 5 6 7 8 9 10"; else blocos="$BLOCO"; fi
+          extra=""
+          if [ "$REFAZER" = "true" ]; then extra="--refazer"; fi
+
+          resultado=0
+          for b in $blocos; do
+            codigo=0
+            python coletar.py --bloco "$b" $extra || codigo=$?
+            if [ "$codigo" -ne 0 ]; then resultado=1; fi
+
+            # salva o bloco no repositório, mesmo se houve falhas
+            git add -A dados logs || resultado=1
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Coleta: bloco $b" || resultado=1
+              enviado=0
+              for t in 1 2 3; do
+                if git push -q; then enviado=1; break; fi
+                sleep 10
+                git pull -q --rebase || true
+              done
+              if [ "$enviado" -eq 0 ]; then
+                echo "::error::Não consegui salvar o bloco $b no repositório"
+                resultado=1
+              fi
+            fi
+            if [ "$codigo" -eq 3 ]; then break; fi
+          done
+          if [ "$resultado" -ne 0 ]; then
+            echo "::error::Houve falhas. Veja a pasta logs e rode de novo sem marcar 'Coletar de novo'."
+          fi
+          exit "$resultado"
