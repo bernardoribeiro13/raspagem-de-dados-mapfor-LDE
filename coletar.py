@@ -80,19 +80,45 @@ def montar_url(endpoint, dims, ano, filtros):
     return f"{BASE_URL}{endpoint}?" + urllib.parse.urlencode({"dims": dims, "filter": ",".join(partes)})
 
 
+def zerada(linha):
+    """True se todos os valores numéricos da linha (fora códigos e ano) são zero ou vazios."""
+    for chave, valor in linha.items():
+        if chave == "year" or chave.endswith("_id") or valor is None:
+            continue
+        if isinstance(valor, str):
+            try:
+                valor = float(valor)
+            except ValueError:
+                continue  # texto, como nomes
+        if isinstance(valor, (int, float)) and not isinstance(valor, bool) and valor != 0:
+            return False
+    return True
+
+
 def pedir(url, ano):
-    """Faz o pedido, com novas tentativas, e devolve as linhas da resposta."""
+    """Faz o pedido, com novas tentativas, e devolve as linhas do ano pedido.
+
+    A API às vezes manda junto linhas de outros anos, todas zeradas: essas são
+    descartadas. Linha de outro ano com valor diferente de zero é erro.
+    """
     for tentativa in range(1, TENTATIVAS + 1):
         try:
             with urllib.request.urlopen(url, timeout=TEMPO_LIMITE) as resposta:
                 linhas = json.load(resposta)["result"]
             if not isinstance(linhas, list):
                 raise ValueError("'result' não é uma lista")
+            do_ano, descartadas = [], 0
             for linha in linhas:
-                if linha.get("year", ano) != ano:
-                    raise ValueError(f"pedi {ano} e veio {linha['year']}")
+                if linha.get("year", ano) == ano:
+                    do_ano.append(linha)
+                elif zerada(linha):
+                    descartadas += 1
+                else:
+                    raise ValueError(f"pedi {ano} e veio {linha['year']} com valores: {str(linha)[:200]}")
+            if descartadas:
+                logging.info("Descartei %d linhas zeradas de outros anos | %s", descartadas, url)
             time.sleep(PAUSA)
-            return linhas
+            return do_ano
         except Exception as e:
             logging.warning("Tentativa %d de %d falhou | %s | %s: %s", tentativa, TENTATIVAS, url, type(e).__name__, e)
             if tentativa == TENTATIVAS:
@@ -109,7 +135,8 @@ def coletar_arquivo(bloco, nivel, extra, caminho, cidades):
         for linha in pedir(montar_url(endpoint, dims, ano, [extra, fixo]), ano):
             linha.setdefault("year", ano)
             if nivel == "municipios" and linha.get("city_id") is None:
-                sem_municipio.append(linha)
+                if not zerada(linha):  # linhas zeradas sem cidade não dizem nada
+                    sem_municipio.append(linha)
             else:
                 linhas.append(linha)
 

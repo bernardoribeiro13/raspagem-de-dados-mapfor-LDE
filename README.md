@@ -69,6 +69,7 @@ Os arquivos do estado e dos municípios têm o mesmo formato, `{"result": [ ... 
 
 - Um arquivo com `{"result":[]}` quer dizer que a API respondeu sem dados para aquele filtro.
 - Alguns arquivos de municípios podem ter também `sem_municipio`: linhas que a API devolveu sem dizer a cidade.
+- Às vezes a API manda, junto com o ano pedido, linhas de outros anos com tudo zerado. Essas linhas são descartadas e anotadas no log completo.
 - A API pode trazer `"name": "Brasil"` nas linhas, mas o filtro pedido é sempre o Piauí.
 - Nem todo município tem dados de matrícula em licenciatura.
 
@@ -84,6 +85,7 @@ Cada execução cria dois arquivos em `logs/`:
 | `Tentativa ... falhou` | um pedido falhou; são até 4 tentativas |
 | `FALHA` / `FICOU FALTANDO` | o arquivo não foi coletado; rode de novo |
 | `LINHAS SEM MUNICÍPIO` | linhas guardadas em `sem_municipio` |
+| `pedi 2012 e veio 2013 com valores` | a API mandou um ano errado com números; o arquivo não é salvo |
 | `CIDADES FORA DA LISTA` | veio um código que não está em `municipios_piaui.json` |
 | `TEMPO ESGOTADO` | passou de 5 horas; rode de novo para continuar |
 | `PAREI` | 5 arquivos seguidos falharam; a API deve estar fora do ar |
